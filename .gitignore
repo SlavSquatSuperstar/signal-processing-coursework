@@ -2,6 +2,10 @@
 .venv/
 *.pyc
 
+# Jupyter Files
+*.ipynb_checkpoints/
+.jupyter/
+
 # IDE Files
 *.code-workspace
 
