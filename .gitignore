@@ -9,5 +9,8 @@
 # IDE Files
 *.code-workspace
 
+# Large Files
+hw5/chb01_18.mat
+
 # macOS Files
 .DS_Store
