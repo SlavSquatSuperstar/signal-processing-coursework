@@ -2,3 +2,5 @@ ipykernel
 jupyterlab
 numpy
 matplotlib
+scipy
+pandas
