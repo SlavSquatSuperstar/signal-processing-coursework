@@ -1,6 +1,6 @@
 ipykernel
 jupyterlab
-numpy
+numpy<2
 matplotlib
 scipy
 pandas
